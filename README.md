@@ -73,6 +73,9 @@ An example TouchDesigner project file is included to demonstrate usage:
     *   *Accurate:* Best edge detection, higher GPU/Neural Engine usage.
     *   *Balanced:* Good trade-off (Default).
     *   *Fast:* Lowest latency, slightly rougher edges.
+*   **Asynchronous Mode:**
+    *   *On (Default):* Runs Vision inference on a background thread. Keeps TouchDesigner UI smooth (60+ FPS) even if inference is slower. Mask updates may lag slightly.
+    *   *Off:* Runs synchronously. The mask is perfectly synced to the current frame, but TouchDesigner framerate will drop to match the inference speed.
 
 ## License
 
