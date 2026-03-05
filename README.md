@@ -13,7 +13,7 @@ A high-performance C++ TOP plugin for TouchDesigner that utilizes Apple's native
 
 ## Requirements
 
-*   **Operating System:** macOS (optimized for Apple Silicon / arm64).
+*   **Operating System:** macOS Sequioa and higher (optimized for Apple Silicon / arm64).
 *   **Software:** TouchDesigner (Commercial or Pro / Non-Commercial might work if C++ TOPs are supported in your version, usually they are).
 *   **Hardware:** Apple Silicon (M1/M2/M3) recommended for best performance.
 
