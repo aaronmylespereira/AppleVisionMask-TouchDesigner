@@ -20,11 +20,13 @@ events:
     names:
       - "uname"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -47,12 +49,15 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
+      - "/Users/aaronpereira/.local/bin/uname"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/uname"
       - "/Users/aaronpereira/miniconda3/bin/uname"
       - "/Users/aaronpereira/miniconda3/condabin/uname"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/uname"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/uname"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/uname"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/uname"
       - "/opt/local/bin/uname"
       - "/opt/local/sbin/uname"
       - "/opt/homebrew/bin/uname"
@@ -64,11 +69,13 @@ events:
     found: "/usr/bin/uname"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -91,6 +98,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -119,11 +127,13 @@ events:
       - "make"
       - "smake"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -146,22 +156,27 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
+      - "/Users/aaronpereira/.local/bin/gmake"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/gmake"
       - "/Users/aaronpereira/miniconda3/bin/gmake"
       - "/Users/aaronpereira/miniconda3/condabin/gmake"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/gmake"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/gmake"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/gmake"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/gmake"
       - "/opt/local/bin/gmake"
       - "/opt/local/sbin/gmake"
     found: "/opt/homebrew/bin/gmake"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -184,6 +199,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -210,11 +226,13 @@ events:
       - "icx"
       - "clang"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -237,12 +255,15 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
+      - "/Users/aaronpereira/.local/bin/cc"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/cc"
       - "/Users/aaronpereira/miniconda3/bin/cc"
       - "/Users/aaronpereira/miniconda3/condabin/cc"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/cc"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/cc"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/cc"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/cc"
       - "/opt/local/bin/cc"
       - "/opt/local/sbin/cc"
       - "/opt/homebrew/bin/cc"
@@ -254,11 +275,13 @@ events:
     found: "/usr/bin/cc"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -281,6 +304,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -308,11 +332,13 @@ events:
     found: "/opt/homebrew/share/cmake/Modules/CMakeCCompilerId.c.in"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -335,6 +361,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -355,7 +382,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is AppleClang, found in:
-        /Users/aaronpereira/BGRemove/build/CMakeFiles/4.2.0/CompilerIdC/a.out
+        /Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/4.2.1/CompilerIdC/a.out
       
   -
     kind: "message-v1"
@@ -419,11 +446,13 @@ events:
       - "ar"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -445,14 +474,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/ar"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -475,6 +507,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -496,11 +529,13 @@ events:
       - "ranlib"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -522,14 +557,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/ranlib"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -552,6 +590,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -573,11 +612,13 @@ events:
       - "strip"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -599,14 +640,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/strip"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -629,6 +673,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -650,11 +695,13 @@ events:
       - "ld"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -676,14 +723,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/ld"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -706,6 +756,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -727,11 +778,13 @@ events:
       - "nm"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -753,14 +806,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/nm"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -783,6 +839,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -804,11 +861,13 @@ events:
       - "objdump"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -830,14 +889,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     found: "/usr/bin/objdump"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -860,6 +922,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -881,11 +944,13 @@ events:
       - "objcopy"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -907,13 +972,16 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
       - "/usr/bin/objcopy"
+      - "/Users/aaronpereira/.local/bin/objcopy"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/objcopy"
       - "/Users/aaronpereira/miniconda3/bin/objcopy"
       - "/Users/aaronpereira/miniconda3/condabin/objcopy"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/objcopy"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/objcopy"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/objcopy"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/objcopy"
       - "/opt/local/bin/objcopy"
       - "/opt/local/sbin/objcopy"
       - "/opt/homebrew/bin/objcopy"
@@ -935,14 +1003,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/objcopy"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/objcopy"
       - "/Users/aaronpereira/.cargo/bin/objcopy"
+      - "/Users/aaronpereira/.lmstudio/bin/objcopy"
     found: false
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -965,6 +1036,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -986,11 +1058,13 @@ events:
       - "readelf"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -1012,13 +1086,16 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
       - "/usr/bin/readelf"
+      - "/Users/aaronpereira/.local/bin/readelf"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/readelf"
       - "/Users/aaronpereira/miniconda3/bin/readelf"
       - "/Users/aaronpereira/miniconda3/condabin/readelf"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/readelf"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/readelf"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/readelf"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/readelf"
       - "/opt/local/bin/readelf"
       - "/opt/local/sbin/readelf"
       - "/opt/homebrew/bin/readelf"
@@ -1040,14 +1117,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/readelf"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/readelf"
       - "/Users/aaronpereira/.cargo/bin/readelf"
+      - "/Users/aaronpereira/.lmstudio/bin/readelf"
     found: false
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1070,6 +1150,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1091,11 +1172,13 @@ events:
       - "dlltool"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -1117,13 +1200,16 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
       - "/usr/bin/dlltool"
+      - "/Users/aaronpereira/.local/bin/dlltool"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/dlltool"
       - "/Users/aaronpereira/miniconda3/bin/dlltool"
       - "/Users/aaronpereira/miniconda3/condabin/dlltool"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/dlltool"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/dlltool"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/dlltool"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/dlltool"
       - "/opt/local/bin/dlltool"
       - "/opt/local/sbin/dlltool"
       - "/opt/homebrew/bin/dlltool"
@@ -1145,14 +1231,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/dlltool"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/dlltool"
       - "/Users/aaronpereira/.cargo/bin/dlltool"
+      - "/Users/aaronpereira/.lmstudio/bin/dlltool"
     found: false
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1175,6 +1264,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1196,11 +1286,13 @@ events:
       - "addr2line"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -1222,13 +1314,16 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
       - "/usr/bin/addr2line"
+      - "/Users/aaronpereira/.local/bin/addr2line"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/addr2line"
       - "/Users/aaronpereira/miniconda3/bin/addr2line"
       - "/Users/aaronpereira/miniconda3/condabin/addr2line"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/addr2line"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/addr2line"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/addr2line"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/addr2line"
       - "/opt/local/bin/addr2line"
       - "/opt/local/sbin/addr2line"
       - "/opt/homebrew/bin/addr2line"
@@ -1250,14 +1345,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/addr2line"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/addr2line"
       - "/Users/aaronpereira/.cargo/bin/addr2line"
+      - "/Users/aaronpereira/.lmstudio/bin/addr2line"
     found: false
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1280,6 +1378,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1301,11 +1400,13 @@ events:
       - "tapi"
     candidate_directories:
       - "/usr/bin/"
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -1327,13 +1428,16 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
       - "/usr/bin/tapi"
+      - "/Users/aaronpereira/.local/bin/tapi"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/tapi"
       - "/Users/aaronpereira/miniconda3/bin/tapi"
       - "/Users/aaronpereira/miniconda3/condabin/tapi"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/tapi"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/tapi"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/tapi"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/tapi"
       - "/opt/local/bin/tapi"
       - "/opt/local/sbin/tapi"
       - "/opt/homebrew/bin/tapi"
@@ -1355,14 +1459,17 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/tapi"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/tapi"
       - "/Users/aaronpereira/.cargo/bin/tapi"
+      - "/Users/aaronpereira/.lmstudio/bin/tapi"
     found: false
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1385,6 +1492,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1415,11 +1523,13 @@ events:
     found: "/usr/bin/c++"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1442,6 +1552,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "find-v1"
     backtrace:
@@ -1469,11 +1580,13 @@ events:
     found: "/opt/homebrew/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1496,6 +1609,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
   -
     kind: "message-v1"
     backtrace:
@@ -1516,7 +1630,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is AppleClang, found in:
-        /Users/aaronpereira/BGRemove/build/CMakeFiles/4.2.0/CompilerIdCXX/a.out
+        /Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/4.2.1/CompilerIdCXX/a.out
       
   -
     kind: "message-v1"
@@ -1579,11 +1693,13 @@ events:
     names:
       - "install_name_tool"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -1606,12 +1722,15 @@ events:
       - "/Users/aaronpereira/.dotnet/tools/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
     searched_directories:
+      - "/Users/aaronpereira/.local/bin/install_name_tool"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/install_name_tool"
       - "/Users/aaronpereira/miniconda3/bin/install_name_tool"
       - "/Users/aaronpereira/miniconda3/condabin/install_name_tool"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/install_name_tool"
       - "/Library/Frameworks/Python.framework/Versions/3.11/bin/install_name_tool"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/install_name_tool"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/install_name_tool"
       - "/opt/local/bin/install_name_tool"
       - "/opt/local/sbin/install_name_tool"
       - "/opt/homebrew/bin/install_name_tool"
@@ -1623,11 +1742,13 @@ events:
     found: "/usr/bin/install_name_tool"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -1650,6 +1771,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
   -
     kind: "try_compile-v1"
@@ -1660,8 +1782,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7"
-      binary: "/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7"
+      source: "/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi"
+      binary: "/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1673,20 +1795,20 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7'
+        Change Dir: '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_ce507/fast
-        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_ce507.dir/build.make CMakeFiles/cmTC_ce507.dir/build
-        gmake[1]: Entering directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7'
-        Building C object CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
-        Apple clang version 17.0.0 (clang-1700.4.4.1)
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_8ea3e/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_8ea3e.dir/build.make CMakeFiles/cmTC_8ea3e.dir/build
+        gmake[1]: Entering directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi'
+        Building C object CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.1 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7 -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
-        clang -cc1 version 17.0.0 (clang-1700.4.4.1) default target arm64-apple-darwin24.6.0
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin24.6.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
         #include "..." search starts here:
@@ -1698,15 +1820,15 @@ events:
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking C executable cmTC_ce507
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ce507.dir/link.txt --verbose=1
-        Apple clang version 17.0.0 (clang-1700.4.4.1)
+        Linking C executable cmTC_8ea3e
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ea3e.dir/link.txt --verbose=1
+        Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.1 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_ce507 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_8ea3e -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1230.1
-        BUILD 16:18:08 Oct 17 2025
+        BUILD 10:14:01 Jan  9 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
         will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
         LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
@@ -1717,8 +1839,8 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -o cmTC_ce507
-        gmake[1]: Leaving directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7'
+        /usr/bin/cc  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -o cmTC_8ea3e
+        gmake[1]: Leaving directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi'
         
       exitCode: 0
   -
@@ -1762,20 +1884,20 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7']
+        ignore line: [Change Dir: '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_ce507/fast]
-        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_ce507.dir/build.make CMakeFiles/cmTC_ce507.dir/build]
-        ignore line: [gmake[1]: Entering directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7']
-        ignore line: [Building C object CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
-        ignore line: [Apple clang version 17.0.0 (clang-1700.4.4.1)]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_8ea3e/fast]
+        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_8ea3e.dir/build.make CMakeFiles/cmTC_8ea3e.dir/build]
+        ignore line: [gmake[1]: Entering directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi']
+        ignore line: [Building C object CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -MF CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o.d -o CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.1 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7 -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-EGCHS7 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
-        ignore line: [clang -cc1 version 17.0.0 (clang-1700.4.4.1) default target arm64-apple-darwin24.6.0]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-RLokXi -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -x c /opt/homebrew/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin24.6.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"]
         ignore line: [#include "..." search starts here:]
@@ -1787,13 +1909,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking C executable cmTC_ce507]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ce507.dir/link.txt --verbose=1]
-        ignore line: [Apple clang version 17.0.0 (clang-1700.4.4.1)]
+        ignore line: [Linking C executable cmTC_8ea3e]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8ea3e.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.1 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_ce507 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_8ea3e -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -1804,18 +1926,18 @@ events:
           arg [-platform_version] ==> ignore
           arg [macos] ==> ignore
           arg [15.0.0] ==> ignore
-          arg [26.1] ==> ignore
+          arg [26.2] ==> ignore
           arg [-syslibroot] ==> ignore
           arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk] ==> ignore
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_ce507] ==> ignore
+          arg [cmTC_8ea3e] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_ce507.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_8ea3e.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
         linker tool for 'C': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
@@ -1844,7 +1966,7 @@ events:
     message: |
       Running the C compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
       @(#)PROGRAM:ld PROJECT:ld-1230.1
-      BUILD 16:18:08 Oct 17 2025
+      BUILD 10:14:01 Jan  9 2026
       configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
       will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
       LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
@@ -1858,8 +1980,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369"
-      binary: "/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369"
+      source: "/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti"
+      binary: "/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1872,21 +1994,21 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369'
+        Change Dir: '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti'
         
-        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_11037/fast
-        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_11037.dir/build.make CMakeFiles/cmTC_11037.dir/build
-        gmake[1]: Entering directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369'
-        Building CXX object CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
-        Apple clang version 17.0.0 (clang-1700.4.4.1)
+        Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_da4b5/fast
+        /opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_da4b5.dir/build.make CMakeFiles/cmTC_da4b5.dir/build
+        gmake[1]: Entering directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti'
+        Building CXX object CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -arch arm64   -v -Wl,-v -MD -MT CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
         clang++: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.1 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369 -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
-        clang -cc1 version 17.0.0 (clang-1700.4.4.1) default target arm64-apple-darwin24.6.0
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin24.6.0
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"
         ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"
         #include "..." search starts here:
@@ -1899,15 +2021,15 @@ events:
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)
          /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)
         End of search list.
-        Linking CXX executable cmTC_11037
-        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11037.dir/link.txt --verbose=1
-        Apple clang version 17.0.0 (clang-1700.4.4.1)
+        Linking CXX executable cmTC_da4b5
+        /opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_da4b5.dir/link.txt --verbose=1
+        Apple clang version 17.0.0 (clang-1700.6.4.2)
         Target: arm64-apple-darwin24.6.0
         Thread model: posix
         InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
-         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.1 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_11037 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_da4b5 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a
         @(#)PROGRAM:ld PROJECT:ld-1230.1
-        BUILD 16:18:08 Oct 17 2025
+        BUILD 10:14:01 Jan  9 2026
         configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
         will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
         LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
@@ -1918,8 +2040,8 @@ events:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/swift
         Framework search paths:
         	/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks
-        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_11037
-        gmake[1]: Leaving directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369'
+        /usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names  -v -Wl,-v CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_da4b5
+        gmake[1]: Leaving directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti'
         
       exitCode: 0
   -
@@ -1965,21 +2087,21 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369']
+        ignore line: [Change Dir: '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti']
         ignore line: []
-        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_11037/fast]
-        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_11037.dir/build.make CMakeFiles/cmTC_11037.dir/build]
-        ignore line: [gmake[1]: Entering directory '/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369']
-        ignore line: [Building CXX object CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
-        ignore line: [Apple clang version 17.0.0 (clang-1700.4.4.1)]
+        ignore line: [Run Build Command(s): /opt/homebrew/bin/cmake -E env VERBOSE=1 /opt/homebrew/bin/gmake -f Makefile cmTC_da4b5/fast]
+        ignore line: [/opt/homebrew/bin/gmake  -f CMakeFiles/cmTC_da4b5.dir/build.make CMakeFiles/cmTC_da4b5.dir/build]
+        ignore line: [gmake[1]: Entering directory '/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti']
+        ignore line: [Building CXX object CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -arch arm64   -v -Wl -v -MD -MT CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -MF CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o.d -o CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -c /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
         ignore line: [clang++: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/../include/c++/v1"]
-        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.1 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369 -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/BGRemove/build/CMakeFiles/CMakeScratch/TryCompile-XlW369 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
-        ignore line: [clang -cc1 version 17.0.0 (clang-1700.4.4.1) default target arm64-apple-darwin24.6.0]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple arm64-apple-macosx15.0.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=non-leaf -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=1 -fobjc-msgsend-selector-stubs -target-sdk-version=26.2 -fvisibility-inlines-hidden-static-local-var -fdefine-target-os-macros -fno-assume-unique-vtables -fno-modulemap-allow-subdirectory-search -target-cpu apple-m1 -target-feature +zcm -target-feature +zcz -target-feature +v8.5a -target-feature +aes -target-feature +altnzcv -target-feature +ccdp -target-feature +complxnum -target-feature +crc -target-feature +dotprod -target-feature +fp-armv8 -target-feature +fp16fml -target-feature +fptoint -target-feature +fullfp16 -target-feature +jsconv -target-feature +lse -target-feature +neon -target-feature +pauth -target-feature +perfmon -target-feature +predres -target-feature +ras -target-feature +rcpc -target-feature +rdm -target-feature +sb -target-feature +sha2 -target-feature +sha3 -target-feature +specrestrict -target-feature +ssbs -target-abi darwinpcs -debugger-tuning=lldb -fdebug-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti -target-linker-version 1230.1 -v -fcoverage-compilation-dir=/Users/aaronpereira/AppleVisionMask_TouchDesigner/build/CMakeFiles/CMakeScratch/TryCompile-rf8mti -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17 -dependency-file CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o.d -skip-unused-modulemap-deps -MT CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -sys-header-deps -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -I/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks -internal-iframework /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -fdeprecated-macro -ferror-limit 19 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -fmax-type-align=16 -fcommon -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -clang-vendor-feature=+disableAtImportPrivateFrameworkInImplementationError -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -x c++ /opt/homebrew/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 17.0.0 (clang-1700.6.4.2) default target arm64-apple-darwin24.6.0]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/local/include"]
         ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/Library/Frameworks"]
         ignore line: [#include "..." search starts here:]
@@ -1992,13 +2114,13 @@ events:
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks (framework directory)]
         ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/SubFrameworks (framework directory)]
         ignore line: [End of search list.]
-        ignore line: [Linking CXX executable cmTC_11037]
-        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_11037.dir/link.txt --verbose=1]
-        ignore line: [Apple clang version 17.0.0 (clang-1700.4.4.1)]
+        ignore line: [Linking CXX executable cmTC_da4b5]
+        ignore line: [/opt/homebrew/bin/cmake -E cmake_link_script CMakeFiles/cmTC_da4b5.dir/link.txt --verbose=1]
+        ignore line: [Apple clang version 17.0.0 (clang-1700.6.4.2)]
         ignore line: [Target: arm64-apple-darwin24.6.0]
         ignore line: [Thread model: posix]
         ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
-        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.1 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_11037 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -dynamic -arch arm64 -platform_version macos 15.0.0 26.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -mllvm -enable-linkonceodr-outlining -o cmTC_da4b5 -L/usr/local/lib -search_paths_first -headerpad_max_install_names -v CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
           arg [-demangle] ==> ignore
           arg [-lto_library] ==> ignore, skip following value
@@ -2009,18 +2131,18 @@ events:
           arg [-platform_version] ==> ignore
           arg [macos] ==> ignore
           arg [15.0.0] ==> ignore
-          arg [26.1] ==> ignore
+          arg [26.2] ==> ignore
           arg [-syslibroot] ==> ignore
           arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk] ==> ignore
           arg [-mllvm] ==> ignore
           arg [-enable-linkonceodr-outlining] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_11037] ==> ignore
+          arg [cmTC_da4b5] ==> ignore
           arg [-L/usr/local/lib] ==> dir [/usr/local/lib]
           arg [-search_paths_first] ==> ignore
           arg [-headerpad_max_install_names] ==> ignore
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_11037.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_da4b5.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lc++] ==> lib [c++]
           arg [-lSystem] ==> lib [System]
           arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/lib/darwin/libclang_rt.osx.a]
@@ -2050,7 +2172,7 @@ events:
     message: |
       Running the CXX compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
       @(#)PROGRAM:ld PROJECT:ld-1230.1
-      BUILD 16:18:08 Oct 17 2025
+      BUILD 10:14:01 Jan  9 2026
       configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h armv6m armv7k armv7m armv7em armv8m.main armv8.1m.main
       will use ld-classic for: armv6 armv7 armv7s i386 armv6m armv7k armv7m armv7em
       LTO support using: LLVM version 17.0.0 (static support for 29, runtime is 29)
@@ -2073,10 +2195,12 @@ events:
     names:
       - "Vision"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -2094,6 +2218,7 @@ events:
       - "/usr/local/share/dotnet/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2115,11 +2240,13 @@ events:
     found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Vision.framework"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -2142,6 +2269,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -2186,10 +2314,12 @@ events:
     names:
       - "CoreVideo"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -2207,6 +2337,7 @@ events:
       - "/usr/local/share/dotnet/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2228,11 +2359,13 @@ events:
     found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreVideo.framework"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -2255,6 +2388,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -2299,10 +2433,12 @@ events:
     names:
       - "Foundation"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -2320,6 +2456,7 @@ events:
       - "/usr/local/share/dotnet/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2341,11 +2478,13 @@ events:
     found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/Foundation.framework"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -2368,6 +2507,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"
@@ -2412,10 +2552,12 @@ events:
     names:
       - "CoreFoundation"
     candidate_directories:
+      - "/Users/aaronpereira/.local/bin/"
+      - "/Users/aaronpereira/.antigravity/antigravity/bin/"
       - "/Users/aaronpereira/miniconda3/bin/"
       - "/Users/aaronpereira/miniconda3/condabin/"
       - "/Library/Frameworks/Python.framework/Versions/3.12/bin/"
-      - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin/"
+      - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin/"
       - "/opt/local/bin/"
       - "/opt/local/sbin/"
       - "/opt/homebrew/bin/"
@@ -2433,6 +2575,7 @@ events:
       - "/usr/local/share/dotnet/"
       - "/Library/Frameworks/Mono.framework/Versions/Current/Commands/"
       - "/Users/aaronpereira/.cargo/bin/"
+      - "/Users/aaronpereira/.lmstudio/bin/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/lib/"
       - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/"
       - "/opt/homebrew/lib/"
@@ -2454,11 +2597,13 @@ events:
     found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/CoreFoundation.framework"
     search_context:
       ENV{PATH}:
+        - "/Users/aaronpereira/.local/bin"
+        - "/Users/aaronpereira/.antigravity/antigravity/bin"
         - "/Users/aaronpereira/miniconda3/bin"
         - "/Users/aaronpereira/miniconda3/condabin"
         - "/Library/Frameworks/Python.framework/Versions/3.12/bin"
         - "/Library/Frameworks/Python.framework/Versions/3.11/bin"
-        - "/Users/aaronpereira/.nvm/versions/node/v14.21.3/bin"
+        - "/Users/aaronpereira/.nvm/versions/node/v24.14.0/bin"
         - "/opt/local/bin"
         - "/opt/local/sbin"
         - "/opt/homebrew/bin"
@@ -2481,6 +2626,7 @@ events:
         - "~/.dotnet/tools"
         - "/Library/Frameworks/Mono.framework/Versions/Current/Commands"
         - "/Users/aaronpereira/.cargo/bin"
+        - "/Users/aaronpereira/.lmstudio/bin"
       CMAKE_INSTALL_PREFIX: "/usr/local"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr"

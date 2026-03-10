@@ -1,5 +1,8 @@
 #include "TOP_CPlusPlusBase.h"
 #include <vector>
+#include <mutex>
+#include <atomic>
+#include <dispatch/dispatch.h>
 
 #ifdef __OBJC__
 #import <Vision/Vision.h>
@@ -20,6 +23,8 @@ public:
 	virtual void		pulsePressed(const char* name, void* reserved1) override;
 
 private:
+	void				runSegmentation(CVPixelBufferRef inputBuffer, int qualityLevel);
+	void				ensurePool(size_t width, size_t height);
 
 #ifdef __OBJC__
 	VNGeneratePersonSegmentationRequest* segmentationRequest;
@@ -29,7 +34,24 @@ private:
 
 	TD::TOP_Context*	myContext;
 	int32_t				myExecuteCount;
-	
-	// State tracking for optimization
-	int					currentQualityLevel; // 0=Accurate, 1=Balanced, 2=Fast
+	int					currentQualityLevel;
+
+	// Async processing via GCD serial queue
+	dispatch_queue_t	processingQueue;
+	std::mutex			maskMutex;
+	std::atomic<bool>	isProcessing{false};
+	std::atomic<bool>	hasCachedMask{false};
+
+	// Cached mask result (protected by maskMutex)
+	std::vector<uint8_t> cachedMaskData;
+	size_t				cachedMaskW = 0;
+	size_t				cachedMaskH = 0;
+
+	// CVPixelBuffer pool for input frames
+	CVPixelBufferPoolRef inputPool = nullptr;
+	size_t				inputPoolW = 0;
+	size_t				inputPoolH = 0;
+
+	// Frame counter for skip logic
+	uint32_t			frameCounter = 0;
 };

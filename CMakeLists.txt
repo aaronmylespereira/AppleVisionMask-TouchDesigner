@@ -31,6 +31,6 @@ set_target_properties(AppleVisionMask PROPERTIES
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Info.plist"
     MACOSX_BUNDLE_BUNDLE_NAME "AppleVisionMask"
     MACOSX_BUNDLE_GUI_IDENTIFIER "com.derivative.AppleVisionMask"
-    XCODE_ATTRIBUTE_WRAPPER_EXTENSION "plugin"
+    BUNDLE_EXTENSION "plugin"
     OUTPUT_NAME "AppleVisionMask"
 )

@@ -7,11 +7,11 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 # The top level Makefile was generated from the following files:
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
-  "/Users/aaronpereira/BGRemove/CMakeLists.txt"
-  "/Users/aaronpereira/BGRemove/Info.plist"
-  "CMakeFiles/4.2.0/CMakeCCompiler.cmake"
-  "CMakeFiles/4.2.0/CMakeCXXCompiler.cmake"
-  "CMakeFiles/4.2.0/CMakeSystem.cmake"
+  "/Users/aaronpereira/AppleVisionMask_TouchDesigner/CMakeLists.txt"
+  "/Users/aaronpereira/AppleVisionMask_TouchDesigner/Info.plist"
+  "CMakeFiles/4.2.1/CMakeCCompiler.cmake"
+  "CMakeFiles/4.2.1/CMakeCXXCompiler.cmake"
+  "CMakeFiles/4.2.1/CMakeSystem.cmake"
   "/opt/homebrew/share/cmake/Modules/CMakeCInformation.cmake"
   "/opt/homebrew/share/cmake/Modules/CMakeCXXInformation.cmake"
   "/opt/homebrew/share/cmake/Modules/CMakeCommonLanguageInclude.cmake"
@@ -52,9 +52,9 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
-  "AppleVisionMask.bundle/Contents/MacOS"
-  "AppleVisionMask.bundle/Contents/Info.plist"
-  "AppleVisionMask.bundle/Contents/Info.plist"
+  "AppleVisionMask.plugin/Contents/MacOS"
+  "AppleVisionMask.plugin/Contents/Info.plist"
+  "AppleVisionMask.plugin/Contents/Info.plist"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 

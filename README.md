@@ -4,17 +4,19 @@ A high-performance C++ TOP plugin for TouchDesigner that utilizes Apple's native
 
 ## Features
 
+*   **Asynchronous Inference:** Processing runs on a background serial queue, preventing TouchDesigner frame drops during segmentation even at high quality levels.
 *   **Real-time Person Segmentation:** Uses Apple's Vision framework for robust detection.
+*   **High-Quality Resizing:** Uses bilinear interpolation to upscale the segmentation mask to match the input resolution for smoother edges.
 *   **Adjustable Quality:** Choose between 'Accurate', 'Balanced', or 'Fast' modes to trade off between precision and performance.
 *   **Output Modes:**
     *   **Composited:** Returns the subject as a white silhouette against a transparent background.
     *   **Mask Only:** Returns the alpha mask directly.
-*   **Opacity Control:** Adjust the transparency of the generated mask.
+*   **Frame Skipping:** Optimized processing that can skip frames to reduce system load while maintaining UI responsiveness.
 
 ## Requirements
 
 *   **Operating System:** macOS (optimized for Apple Silicon / arm64).
-*   **Software:** TouchDesigner (Commercial or Pro / Non-Commercial might work if C++ TOPs are supported in your version, usually they are).
+*   **Software:** TouchDesigner (Commercial or Pro / Non-Commercial might work if C++ TOPs are supported in your version).
 *   **Hardware:** Apple Silicon (M1/M2/M3) recommended for best performance.
 
 ## Building the Plugin
@@ -33,7 +35,7 @@ A high-performance C++ TOP plugin for TouchDesigner that utilizes Apple's native
     ```bash
     make
     ```
-5.  The resulting `AppleVisionMask.plugin` will be created in the `build` directory (or `build/AppleVisionMask.plugin/Contents/MacOS/` depending on CMake setup, but usually the `.plugin` bundle is the artifact).
+5.  The resulting `AppleVisionMask.plugin` will be created in the `build` directory.
 
 ## Installation & Unquarantining
 
@@ -41,39 +43,27 @@ Since this is a custom unsigned plugin, macOS will likely quarantine it, prevent
 
 1.  Locate the `AppleVisionMask.plugin` file (either downloaded or built).
 2.  Open Terminal.
-3.  Run the following command, adjusting the path to where your plugin is located:
+3.  Run the following command:
 
     ```bash
     sudo xattr -d com.apple.quarantine /path/to/AppleVisionMask.plugin
     ```
-    
-    *Example:* If you are in the build folder:
-    ```bash
-    sudo xattr -d com.apple.quarantine AppleVisionMask.plugin
-    ```
-
-4.  **To use in TouchDesigner:**
-    *   **Option A (Custom Operator):** Place the `AppleVisionMask.plugin` into your standard TouchDesigner Plugins folder (e.g., `~/Documents/TouchDesigner/Plugins`). Restart TouchDesigner. It should appear in the TOPs dialog under the "Custom" tab (or as "Apple Vision Mask").
-    *   **Option B (CPlusPlus TOP):** Create a **CPlusPlus TOP** in your project. In the "Plugin Path" parameter, browse and select the `AppleVisionMask.plugin` file.
-
-## Example
-
-An example TouchDesigner project file is included to demonstrate usage:
-
-*   **File:** `Examples/AppleMask.toe`
-*   **Usage:** Open this file in TouchDesigner. It is pre-configured to look for the plugin (you may need to re-link the "Plugin Path" on the CPlusPlus TOP if it's not found).
 
 ## Parameters
 
 *   **Opacity:** Controls the alpha transparency of the output.
 *   **Output Mode:**
-    *   *Composited:* Outputs a white cutout.
-    *   *Mask Only:* Outputs just the alpha channel (useful for masking other textures).
-*   **Quality:**
+    *   *Composited:* Outputs a white cutout silhouette.
+    *   *Mask Only:* Outputs just the 8-bit alpha channel.
+*   **Vision Quality:**
     *   *Accurate:* Best edge detection, higher GPU/Neural Engine usage.
     *   *Balanced:* Good trade-off (Default).
     *   *Fast:* Lowest latency, slightly rougher edges.
+*   **Process Every N Frames:** Skips segmentation updates to save resources (e.g., set to 2 to process at 30fps while TD runs at 60fps).
+*   **Output Resolution:**
+    *   *Match Input Resolution:* Smooth bilinear upscaling to match your input TOP resolution.
+    *   *Native Mask Resolution:* Faster output at the internal model resolution (bypasses resizing).
 
 ## License
 
-MIT License so use as needed
+MIT License

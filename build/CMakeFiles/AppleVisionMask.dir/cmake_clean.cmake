@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "AppleVisionMask.bundle/Contents/MacOS/AppleVisionMask"
-  "AppleVisionMask.bundle/Contents/MacOS/AppleVisionMask.pdb"
+  "AppleVisionMask.plugin/Contents/MacOS/AppleVisionMask"
+  "AppleVisionMask.plugin/Contents/MacOS/AppleVisionMask.pdb"
   "CMakeFiles/AppleVisionMask.dir/AppleVisionMask.mm.o"
   "CMakeFiles/AppleVisionMask.dir/AppleVisionMask.mm.o.d"
 )
