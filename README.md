@@ -4,20 +4,18 @@ A high-performance C++ TOP plugin for TouchDesigner that utilizes Apple's native
 
 ## Features
 
-*   **Asynchronous Inference:** Processing runs on a background serial queue, preventing TouchDesigner frame drops during segmentation even at high quality levels.
-*   **Real-time Person Segmentation:** Uses Apple's Vision framework for robust detection.
+*   **Asynchronous Inference (60 FPS Ready):** Optimized processing runs on a background queue. The plugin reuses model requests to maintain maximum performance.
+*   **Frame-Perfect Synchronization:** The plugin maintains a queue of input frames and outputs a **delayed original image** that perfectly matches the latency of the asynchronous mask.
+*   **Steady Framerate:** Even when the mask is processing, the node continues to output at the full TouchDesigner frame rate (e.g., 60fps), avoiding stuttering.
 *   **High-Quality Resizing:** Uses bilinear interpolation to upscale the segmentation mask to match the input resolution for smoother edges.
-*   **Adjustable Quality:** Choose between 'Accurate', 'Balanced', or 'Fast' modes to trade off between precision and performance.
-*   **Output Modes:**
-    *   **Composited:** Returns the subject as a white silhouette against a transparent background.
-    *   **Mask Only:** Returns the alpha mask directly.
-*   **Frame Skipping:** Optimized processing that can skip frames to reduce system load while maintaining UI responsiveness.
+*   **Adjustable Quality:** Choose between 'Accurate', 'Balanced', or 'Fast' modes.
+*   **Diagnostic Info:** Includes Info CHOP channels to monitor processing latency and internal queue state.
 
 ## Requirements
 
 *   **Operating System:** macOS (optimized for Apple Silicon / arm64).
-*   **Software:** TouchDesigner (Commercial or Pro / Non-Commercial might work if C++ TOPs are supported in your version).
-*   **Hardware:** Apple Silicon (M1/M2/M3) recommended for best performance.
+*   **Software:** TouchDesigner (Commercial or Pro).
+*   **Hardware:** Apple Silicon (M1/M2/M3) recommended.
 
 ## Building the Plugin
 
@@ -35,34 +33,30 @@ A high-performance C++ TOP plugin for TouchDesigner that utilizes Apple's native
     ```bash
     make
     ```
-5.  The resulting `AppleVisionMask.plugin` will be created in the `build` directory.
 
-## Installation & Unquarantining
+## Usage in TouchDesigner
 
-Since this is a custom unsigned plugin, macOS will likely quarantine it, preventing it from loading in TouchDesigner. You **must** remove the quarantine attribute before use.
+The plugin provides two synchronized output buffers:
+1.  **Output 0 (Main):** The Alpha Mask or Composited image (based on "Output Mode").
+2.  **Output 1:** The **Delayed Original Image** (synchronized to the mask's latency).
 
-1.  Locate the `AppleVisionMask.plugin` file (either downloaded or built).
-2.  Open Terminal.
-3.  Run the following command:
+### How to access the Second Output:
+1.  Create your **CPlusPlus TOP** and load the plugin.
+2.  Create a **Render Select TOP**.
+3.  In the "TOP" parameter of the Render Select, point it to your CPlusPlus TOP.
+4.  Set the **Color Buffer Index** parameter to `1`.
 
-    ```bash
-    sudo xattr -d com.apple.quarantine /path/to/AppleVisionMask.plugin
-    ```
+### Monitoring Performance:
+Connect an **Info CHOP** to the CPlusPlus TOP to see:
+*   `latency_frames`: How many frames behind the current input the output is (typically 2-4 frames depending on quality).
+*   `queue_size`: The number of frames currently stored in the internal delay line.
 
 ## Parameters
 
 *   **Opacity:** Controls the alpha transparency of the output.
-*   **Output Mode:**
-    *   *Composited:* Outputs a white cutout silhouette.
-    *   *Mask Only:* Outputs just the 8-bit alpha channel.
-*   **Vision Quality:**
-    *   *Accurate:* Best edge detection, higher GPU/Neural Engine usage.
-    *   *Balanced:* Good trade-off (Default).
-    *   *Fast:* Lowest latency, slightly rougher edges.
-*   **Process Every N Frames:** Skips segmentation updates to save resources (e.g., set to 2 to process at 30fps while TD runs at 60fps).
-*   **Output Resolution:**
-    *   *Match Input Resolution:* Smooth bilinear upscaling to match your input TOP resolution.
-    *   *Native Mask Resolution:* Faster output at the internal model resolution (bypasses resizing).
+*   **Output Mode:** *Composited* or *Mask Only*.
+*   **Vision Quality:** *Accurate*, *Balanced*, or *Fast*. Use **Fast** for the lowest latency at 60fps.
+*   **Process Every N Frames:** Skips segmentation updates to save resources.
 
 ## License
 
